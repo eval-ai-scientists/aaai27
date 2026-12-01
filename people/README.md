@@ -49,11 +49,13 @@ All cropped square with the frame biased upward, 400x400, JPEG quality 82.
 `zhenyu-wang.jpg` stays at 192 px, since its source is 256 px, and that still
 covers the 54 px avatar at three times pixel density.
 
-## Complete
+## Coverage
 
-Every person card carries a photograph. The twenty files cover twenty
-people, and Hongtu Zhu's serves two cards. The initials fallback stays in the
-CSS, so a card whose file is removed falls back to its initials.
+Every person card but Xiaopeng Yang's carries a photograph. Yang's card,
+under Demo talk in the program, shows the initials XY until a photograph
+arrives. The twenty files cover twenty people, and Hongtu Zhu's serves two
+cards. The initials fallback stays in the CSS, so a card whose file is removed
+falls back to its initials.
 
 ## Permission
 
